@@ -1,0 +1,136 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #1a1a1a;
+  color: #e0e0e0;
+  font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 1.6rem;
+  margin-bottom: 16px;
+  color: #f5c842;
+}
+
+#app {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+#video-container {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+  background: #000;
+  border: 2px solid #444;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+#camera {
+  display: block;
+  width: 100%;
+  max-height: 540px;
+  object-fit: contain;
+}
+
+#overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: auto;
+  cursor: crosshair;
+}
+
+#calibration-hint {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.75);
+  color: #f5c842;
+  text-align: center;
+  padding: 8px;
+  font-size: 0.9rem;
+}
+
+#calibration-hint.hidden {
+  display: none;
+}
+
+#corner-count {
+  margin-left: 8px;
+  font-weight: bold;
+}
+
+#controls {
+  display: flex;
+  gap: 12px;
+  margin: 12px 0;
+  justify-content: center;
+}
+
+button {
+  background: #333;
+  color: #e0e0e0;
+  border: 1px solid #555;
+  border-radius: 6px;
+  padding: 8px 18px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover:not(:disabled) {
+  background: #4a4a4a;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+#info-panel {
+  background: #252525;
+  border: 1px solid #444;
+  border-radius: 8px;
+  padding: 14px 20px;
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+#status {
+  font-weight: bold;
+  color: #aaa;
+}
+
+#board-size-display {
+  color: #888;
+  font-size: 0.85rem;
+}
+
+#last-move {
+  color: #8ec7f7;
+}
+
+#white-move {
+  color: #f5c842;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+#move-history {
+  margin-top: 8px;
+  color: #777;
+  font-size: 0.82rem;
+  max-height: 80px;
+  overflow-y: auto;
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>圍棋視覺助手</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div id="app">
+    <h1>圍棋視覺助手</h1>
+
+    <div id="video-container">
+      <video id="camera" autoplay playsinline muted></video>
+      <canvas id="overlay"></canvas>
+      <div id="calibration-hint">
+        點擊棋盤的四個角落校準（左上 → 右上 → 右下 → 左下）
+        <span id="corner-count">0 / 4</span>
+      </div>
+    </div>
+
+    <div id="controls">
+      <button id="btn-recalibrate">重新校準</button>
+      <button id="btn-start" disabled>開始偵測</button>
+      <button id="btn-stop" disabled>停止偵測</button>
+    </div>
+
+    <div id="info-panel">
+      <div id="status">等待校準…</div>
+      <div id="board-size-display"></div>
+      <div id="last-move"></div>
+      <div id="white-move"></div>
+      <div id="move-history"></div>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

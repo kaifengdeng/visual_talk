@@ -1,0 +1,5 @@
+fastapi
+uvicorn[standard]
+edge-tts
+opencv-python-headless
+numpy
